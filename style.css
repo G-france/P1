@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    background-color: rgb(15, 15, 15);
+    color: white;
+    text-align: justify;
+    line-height: 32px;
+}
+
+header {
+    border-bottom: 2px solid white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color:white;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    border-bottom: 2px solid #ffff;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+.titulo {
+    display: flex;
+    gap: 10px;
+}
+
+#inicio {
+    margin-bottom: 55px;
+}
+
+#inicio img {
+    width: 40px;
+    height: 40px;
+}
+
+main {
+    margin: 40px;
+}
+
+main a {
+    text-decoration: underline;
+    color: white;
+}
+
+main a:hover {
+    color: rgb(84, 87, 87);
+}
+
+.fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.conquistas {
+    display: flex;
+    gap: 15px;
+}
+
+.conquistas img {
+    width: 420px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+    border: 1px solid #ccc;
+}
+
+.subtitulo {
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.texto-foto {
+    text-align: justify;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: auto;
+    background-color: black;
+}
+
+footer a {
+    text-decoration: underline;
+    color: white;
+}
+
+footer a:hover {
+    color: rgb(84, 87, 87);
+}
