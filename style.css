@@ -102,6 +102,78 @@ main a:hover {
     text-align: justify;
 }
 
+.comeco {
+    display: flex;
+    gap: 10px;
+}
+
+.comeco img {
+    width: 40px;
+    height: 40px;
+}
+
+#politica {
+    margin-bottom: 50px;
+}
+
+#politica ul {
+    margin: 16px;
+}
+
+#tecnico {
+    margin-bottom: 50px;
+}
+
+#tecnico ul {
+    margin: 16px;
+    line-height: 40px;
+}
+
+#jogadores {
+    margin-bottom: 50px;
+}
+
+#jogadores ol {
+    margin: 16px;
+}
+
+.jogador-lista1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(11, auto);
+}
+
+#negocios ol {
+    margin: 16px;
+    line-height: 40px;
+}
+
+.titulo2 {
+    display: flex;
+    gap: 10px;
+}
+
+.titulo2 img {
+    width: 40px;
+    height: 40px;
+}
+
+#texto-tabela {
+    margin-bottom: 20px;
+}
+
+#texto-tabela p {
+    max-width: 650px;
+}
+
+#tabela table, th, td {
+    display: flex;
+    text-align: center;
+    border: 1px solid white;
+}
+
 footer {
     display: flex;
     flex-direction: column;
